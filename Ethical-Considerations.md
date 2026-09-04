@@ -1,0 +1,1 @@
+Loke & Matthews (2020) ethicsfordesigners.com: Ethical Disclaimer canvas
