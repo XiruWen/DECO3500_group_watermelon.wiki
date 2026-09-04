@@ -1,4 +1,5 @@
 # Team Details
+| | |
 |---|---|
 | **Project Title** | EchoSpot |
 | **Team Number** | Team 10 |
