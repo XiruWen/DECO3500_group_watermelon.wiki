@@ -39,8 +39,8 @@ This is the meeting records of Team 10, with both online meetings and In-class d
 
 ### 13/8/2026 (Thursday) · In-class Discussion
 
-**Present:** Yiqin Cai, Lingjie Ruan, Xiru Wen, Jie Wen, Chuxin Zhang
-**Absent:** None
+**Present:** Yiqin Cai, Lingjie Ruan, Xiru Wen, Jie Wen
+**Absent:** Chuxin Zhang
 **Duration:** ______
 **Minutes by:** ______
 **Focus:** ______
@@ -109,8 +109,8 @@ This is the meeting records of Team 10, with both online meetings and In-class d
 
 ### 18/8/2026 (Tuesday) · In-class Discussion
 
-**Present:** Yiqin Cai, Lingjie Ruan, Xiru Wen, Jie Wen, Chuxin Zhang
-**Absent:** None
+**Present:** Lingjie Ruan, Xiru Wen, Jie Wen, Chuxin Zhang
+**Absent:** Yiqin Cai
 **Duration:** ______
 **Minutes by:** ______
 **Focus:** ______
