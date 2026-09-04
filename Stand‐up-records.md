@@ -11,17 +11,12 @@ This is the meeting records of Team 10, with both online meetings and In-class d
 
 **Duration:** 11:00-14:00
 
-**Focus:** ______
-
-**Progress since last meeting**
-
-- ______
-- ______
+**Focus:** Ice-breaking and domain communication
 
 **Discussion**
 
-- ______
-- ______
+- Shared the domains each member had explored in earlier classes: English learning, social anxiety, workplace stress, music sharing. 
+- Looked for overlaps: involve social connection and low-pressure interaction. 
 
 **Decisions**
 
