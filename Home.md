@@ -1,11 +1,10 @@
 # Team Details
-| | |
 |---|---|
 | **Project Title** | EchoSpot |
 | **Team Number** | Team 10 |
 | **Team Name** | Watermelon |
 
-## Team Members
+# Team Members
 
 | Name | Preferred Name | Git Name | Email |
 |---|---|---|---|
