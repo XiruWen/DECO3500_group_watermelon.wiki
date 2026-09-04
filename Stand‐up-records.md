@@ -1,5 +1,5 @@
 This is the meeting records of Team 10, with both online meetings and In-class discussions. 
-
+---
 
 ## Week 3
 
@@ -95,7 +95,7 @@ Reason: makes location essential to the experience rather than an added feature.
 - Recap of the agreed domain and concept
 - Decide platforms for file storage and version tracking
 
-
+---
 
 ## Week 4
 
@@ -205,7 +205,7 @@ Reason: makes location essential to the experience rather than an added feature.
 - ______ — owner — due
 - ______ — owner — due
 
-
+---
 
 ## Week 5
 
@@ -315,7 +315,7 @@ Reason: makes location essential to the experience rather than an added feature.
 - ______ — owner — due
 - ______ — owner — due
 
-
+---
 
 
 ## Week 6
