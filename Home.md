@@ -1,6 +1,6 @@
 # Team Details
 | | |
-|---|---|
+
 | **Project Title** | EchoSpot |
 | **Team Number** | Team 10 |
 | **Team Name** | Watermelon |
