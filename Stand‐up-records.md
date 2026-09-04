@@ -16,21 +16,18 @@ This is the meeting records of Team 10, with both online meetings and In-class d
 **Discussion**
 
 - Shared the domains each member had explored in earlier classes: English learning, social anxiety, workplace stress, music sharing. 
-- Looked for overlaps: involve social connection and low-pressure interaction. 
+- Looked for overlaps: social connection and low-pressure interaction. 
+- Considered whether a hybrid domain would be stronger than picking one. 
 
 **Decisions**
 
-- Decided ______. Reason: ______. Rejected ______ because ______.
-- ______
+- Decided to combine the four directions into a hybrid domain. 
 
-**Blockers / Risks**
-
-- ______
 
 **Next steps**
-
-- ______ — owner — due
-- ______ — owner — due
+- Four directions are too broad, needs narrowing. 
+- No target user group identified yet. 
+- Unclear how English learning fits with the others. 
 
 ---
 
@@ -41,32 +38,41 @@ This is the meeting records of Team 10, with both online meetings and In-class d
 **Absent:** Chuxin Zhang
 
 **Duration:** 14:00-16:00
-**Minutes by:** ______
-**Focus:** ______
+
+**Focus:** Narrowing to one direction and connecting it to mobile and location
 
 **Progress since last meeting**
 
-- ______
-- ______
+- Each member reviewed how their original domain could fit a music-sharing concept. 
 
 **Discussion**
 
-- ______
-- ______
+- Which of the four directions to keep as the core. 
+- How to make the concept to be mobile. 
+- Location as the mechanism: music tied to physical places. 
 
 **Decisions**
 
-- Decided ______. Reason: ______. Rejected ______ because ______.
-- ______
+- Decided on low-pressure music sharing as the domain. 
+
+Reason: keeps the social connection theme without the pressure of direct interaction. 
+
+Rejected English learning and workplace stress because they fit mobile and location less naturally. 
+
+- Decided the concept is an app for leaving music at specific locations. 
+
+Reason: makes location essential to the experience rather than an added feature. 
+
+
 
 **Blockers / Risks**
 
-- ______
+- Target user group still undefined. 
+- No concept variations explored yet. 
 
 **Next steps**
 
-- ______ — owner — due
-- ______ — owner — due
+- Draft concept variations (all members)
 
 ---
 
@@ -78,31 +84,16 @@ This is the meeting records of Team 10, with both online meetings and In-class d
 
 **Duration:** 19:00-19:30
 
-**Focus:** ______
+**Focus:** Syncing progress and setting up shared documentation
 
 **Progress since last meeting**
 
-- ______
-- ______
+- Concept direction confirmed in Thursday's class. 
 
 **Discussion**
 
-- ______
-- ______
-
-**Decisions**
-
-- Decided ______. Reason: ______. Rejected ______ because ______.
-- ______
-
-**Blockers / Risks**
-
-- ______
-
-**Next steps**
-
-- ______ — owner — due
-- ______ — owner — due
+- Recap of the agreed domain and concept
+- Decide platforms for file storage and version tracking
 
 
 
