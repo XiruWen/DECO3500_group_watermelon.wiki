@@ -21,8 +21,9 @@ Four concepts and function diagram
 | <img src="https://github.com/user-attachments/assets/d02d2e10-c816-44b7-97a4-07c03bc50d24" width="400"> | <img src="https://github.com/user-attachments/assets/f10383fe-d3f7-4e23-bfdc-bbae1fc54a96" width="400"> |
 
 Early prototype
-| |
-|---|
+## Early prototype
+
+<img src="https://github.com/user-attachments/assets/e27636f6-5723-4088-a2d8-f11c3d8a078b" width="800">
 
 
 ## Evaluation findings (Chuxin Zhang)
