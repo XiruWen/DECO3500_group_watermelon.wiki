@@ -14,7 +14,8 @@ supplementary documentation/appendices as needed)
 
 
 ## Early prototype (Yiqin Cai)
-![alt](url)
+<img width="1440" height="1560" alt="concept-a-ar-camera" src="https://github.com/user-attachments/assets/a76c0681-7431-4809-ab03-c010af584b44" />
+
 
 ## Evaluation findings (Chuxin Zhang)
 
