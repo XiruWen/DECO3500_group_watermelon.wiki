@@ -7,4 +7,4 @@
 supplementary documentation/appendices as needed)
 
 
-## User research findings (XiruWen)
+## User research findings (Xiru Wen)
