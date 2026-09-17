@@ -7,8 +7,9 @@
 supplementary documentation/appendices as needed)
 
 ## Poster and promotional material
-<img width="3174" height="4490" alt="Promo poster — A2@2x" src="https://github.com/user-attachments/assets/92e57f1e-f486-4565-b19c-f4bb846262db" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/92e57f1e-f486-4565-b19c-f4bb846262db" width="500">
+</p>
 
 ## User research findings (Xiru Wen)
 
