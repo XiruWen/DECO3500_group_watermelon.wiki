@@ -5,3 +5,6 @@
 • Who did what
 • ~1,000 words plus images (references excluded, any consistent style, can link to additional
 supplementary documentation/appendices as needed)
+
+
+## User research findings (XiruWen)
