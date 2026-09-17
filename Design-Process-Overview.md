@@ -14,7 +14,7 @@ supplementary documentation/appendices as needed)
 
 
 ## Early prototype (Yiqin Cai)
-
+![alt](url)
 
 ## Evaluation findings (Chuxin Zhang)
 
