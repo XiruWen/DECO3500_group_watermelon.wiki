@@ -15,33 +15,26 @@ supplementary documentation/appendices as needed)
 We ran 15 interviews with students, a music club member, three creators, and one music app planner. Four things came up every single time.
 
 One, people choose music by the moment, by their mood, the weather, what they're doing, not by a fixed taste. Two, a song sticks to a place once something happens there, a bus stop, a park, even a lift. Three, a trace is only trusted if there's a person and a reason behind it. Without that it's just an algorithm, and anonymity actually makes people more curious. Four, people want to reply to a trace but often don't, because replying is effort or awkward, and that reply is the moment that matters.
-## Interview Keywords
+## Interview Keywords + key findings
 
-| Theme | Keyword | Meaning / evidence | Design implication|
-|---|---|---|---|
-| Contextual computing | Moment-driven | People pick by mood, weather, what they're doing, not a fixed taste | Each echo carries a mood and scene tag |
-| Contextual computing | Ambient sound memory | Grinder, lift, mahjong sounds are the strongest place anchors | Let users record their own ambient sound, keep traces |
-| Time-space matrix | Place-binding | A song sticks to a place once something happens there (lift, bus 66, park, lake) | Song pinned to a real spot on the map |
-| Curation over algorithm | Human curation | A messy playlist proves a human chose it, and people love that | EchoVibe shared queue that shows who picked it |
-| Curation over algorithm | Discovery through people | Friends, communities, small venues; info is scattered | Place based distribution instead of algorithm feed |
-| Curation over algorithm | Creator discovery gap | Indie makers most worry about being found by the right people | Let creators drop tracks at meaningful places |
-| Social, not social media | Person plus reason | A song with no name and no why is just an algorithm | Add a why line, anonymous but with context |
-| Social, not social media | Anonymous curiosity | A stranger's trace has zero social pressure, so people listen harder | Nickname and avatar only, no live location |
-| Awareness to conversation | Want to reply but don't | They hold back because it's effort or awkward | One-step reply, like as icebreaker |
-| Privacy and self-presentation | Leaving is performing taste | Dropping a song shows your taste and risks privacy (anyone can guess where I am) | Leaving stays deliberate, allow edit and remove |
-| Privacy and self-presentation | Asymmetric use | Everyone takes more than they give, and picks anonymous spots | Accept the imbalance, let people pick by anonymity |
-| Cold start | Persistence is trust | If a trace vanishes, the app feels dead | Seed local echoes, keep density within campus |
+<table>
+<thead><tr><th>F#</th><th>Theme</th><th>Keyword</th><th>Meaning / evidence</th><th>Design guidance</th></tr></thead>
+<tbody>
+<tr><td>F1</td><td rowspan="2">Contextual computing</td><td>Moment-driven</td><td>People pick by mood, weather, what they're doing, not a fixed taste</td><td>Each echo carries a mood and scene tag</td></tr>
+<tr><td></td><td>Ambient sound memory</td><td>Grinder, lift, mahjong sounds are the strongest place anchors</td><td>Let users record their own ambient sound, keep traces</td></tr>
+<tr><td>F2</td><td>Time-space matrix</td><td>Place-binding</td><td>A song sticks to a place once something happens there (lift, bus 66, park, lake)</td><td>Song pinned to a real spot on the map</td></tr>
+<tr><td>F6</td><td rowspan="3">Curation over algorithm</td><td>Human curation</td><td>A messy playlist proves a human chose it, and people love that</td><td>EchoVibe shared queue that shows who picked it</td></tr>
+<tr><td>F6</td><td>Discovery through people</td><td>Friends, communities, small venues; info is scattered</td><td>Place based distribution instead of algorithm feed</td></tr>
+<tr><td>F6</td><td>Creator discovery gap</td><td>Indie makers most worry about being found by the right people</td><td>Let creators drop tracks at meaningful places</td></tr>
+<tr><td>F3</td><td rowspan="2">Social, not social media</td><td>Person plus reason</td><td>A song with no name and no why is just an algorithm</td><td>Add a why line, anonymous but with context</td></tr>
+<tr><td>F3</td><td>Anonymous curiosity</td><td>A stranger's trace has zero social pressure, so people listen harder</td><td>Nickname and avatar only, no live location</td></tr>
+<tr><td>F4</td><td>Awareness to conversation</td><td>Want to reply but don't</td><td>They hold back because it's effort or awkward</td><td>One-step reply, like as icebreaker</td></tr>
+<tr><td>F5</td><td rowspan="2">Privacy and self-presentation</td><td>Leaving is performing taste</td><td>Dropping a song shows your taste and risks privacy (anyone can guess where I am)</td><td>Leaving stays deliberate, allow edit and remove</td></tr>
+<tr><td>F5</td><td>Asymmetric use</td><td>Everyone takes more than they give, and picks anonymous spots</td><td>Accept the imbalance, let people pick by anonymity</td></tr>
+<tr><td></td><td>Cold start</td><td>Persistence is trust</td><td>If a trace vanishes, the app feels dead</td><td>Seed local echoes, keep density within campus</td></tr>
+</tbody>
+</table>
 
-## Key findings
-
-| # | Finding | Design implication |
-|---|---|---|
-| F1 | Choice is made by the moment, not a fixed taste | Each echo carries a mood and scene tag |
-| F2 | A song binds to a place once something happens there (students, creators, planner all say so) | Song pinned to a spot (EchoNotes) |
-| F3 | A trace is trusted only with a person and a reason; anonymity raises curiosity and safety | Nickname and avatar only, no live location, add a why line |
-| F4 | People want to reply but often don't; the reply is the moment that matters | One-step reply, like as icebreaker, reject listen only |
-| F5 | Leaving is performing taste, with privacy risk, and use is naturally asymmetric | Leaving stays deliberate, allow edit and remove, accept the imbalance |
-| F6 | Creators' biggest pain is being found by the right people; everyone wants discovery with a story | Place based distribution, with context, with own recording |
 
 ## Social & Mobile Computing mapping
 
