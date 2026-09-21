@@ -46,10 +46,10 @@ supplementary documentation/appendices as needed)
 
 | Course concept | What the research shows | How EchoSpot answers |
 |---|---|---|
-| Time-space matrix | Parties are same time same place; lift songs are different time same place | EchoNotes lands exactly in the cell where technology is truly needed |
-| Awareness to conversation to mutual learning | Many traces get seen but not answered | We add the answer step |
-| Contextual computing | Mood, weather, activity, night safety are all context | Context is atmosphere and moment, not coordinates |
-| Social, not social media | People want anonymity, they don't want to meet the barista | No profiles, no follows; the social unit is a place, not a person |
+| **Time-space**: same vs different time, same vs different place, makes four cases. A phone app is most useful for "different time, same place" (you see what someone left after they're gone) | Parties are same time same place; but lift songs and bus 66 songs are found "different time, same place" | EchoSpot's main mode sits in that "different time, same place" cell, where tech actually earns its keep |
+| **Awareness to conversation to mutual learning**: first you notice a trace, then you reply, then over time the trace builds into shared memory | Many traces get seen but not answered, the conversation step breaks | We add the reply step on purpose, so an echo can go from noticed to answered |
+| **Contextual computing**: the app should know the "here and now" background, not just a GPS pin | Mood, weather, what you're doing, night safety are the real background | We treat context as atmosphere plus the moment, not coordinates; so an echo carries a mood tag and a why line |
+| **Social, not social media**: real human interaction, not another platform to grow followers and a persona | People want anonymity, they don't want to be friends with the barista | No profile, no follows, no feed; the social unit is a place, not a person |
 
 ## Clear experience requirements (Jie Wen)
 
