@@ -46,7 +46,6 @@ One, people choose music by the moment, by their mood, the weather, what they're
 | **Social, not social media**: real human interaction, not another platform to grow followers and a persona | People want anonymity, they don't want to be friends with the barista | No profile, no follows, no feed; the social unit is a place, not a person |
 
 ## Clear experience requirements (Jie Wen)
-## Clear experience requirements (Jie Wen)
 
 ### Design Goal
 
