@@ -132,6 +132,64 @@ Early prototype
 
 ## Evaluation findings (Chuxin Zhang)
 
+### Method
+
+Six in-situ sessions were run with the v1 prototype in the real places it is designed for:
+**three sharers** left an echo (Brisbane Jazz Club, UQ Lakes, the Route 199 stop on Adelaide
+Street) and **three finders**, tested separately, arrived later and looked for one (the jazz
+club, Brunswick Street Mall, outside the UQ Library). Participants thought aloud while using the
+prototype and were then asked deliberately critical questions — when they would *not* want this —
+rather than questions that invite approval. Features not yet built (distance-gated playback,
+replying) were performed by the facilitator. Session records: [`evaluation/`](../tree/main/evaluation).
+
+### Findings
+
+**1. Being at the place is the value — and the radius slider gives it away.** All three finders
+noticed the 1 km search radius and none widened it. *"If I drag the range farther out, then I'm
+just browsing songs from random parts of Brisbane. I could do that in any music app."* (F3) Both
+finders who engaged were 20–30 m from the drop point and stayed to hear the whole clip. Walking
+to the place read as reward, not friction — but the prototype currently lets anyone play anything
+within 5 km. **Supports ER2.**
+
+**2. The title is carrying the whole experience, and it cannot.** Every finder chose an echo from
+its title and icon alone. F2 expected a song, found nine seconds of humming, and stopped
+exploring altogether — one mismatched expectation ended the session. All three asked for the same
+missing thing: *"Tell me what kind of audio it is before I open it."* (F2) **Supports ER4.**
+
+**3. People cannot share the music they mean to share.** S3 set out to leave a streaming track
+and could not: *"The song is in Spotify, not in my Files app... I haven't had MP3s on my phone
+for years."* The workaround — re-recording from a second phone — produced traffic noise, and both
+S1 and S3 raised copyright and performer consent unprompted. **Affects ER7.**
+
+**4. The response loop stops at a heart.** Finders wanted to answer, but in one gesture and at
+arm's length: *"If there were a reply option, I might leave another jazz track. I don't need to
+contact them properly."* (F1) Sharers wanted the same shape of reply and no direct contact — and
+said silence would end their contribution: *"If I left two or three and there was never any
+reaction at all — not even a play count or a like — I would probably stop."* (S1) **Supports ER6.**
+
+**5. Identity is settled; context is not.** All six wanted a nickname and none wanted a real name.
+For the finders, identity was not what was missing: *"A stranger's name doesn't change the
+recording. A short note about why they left it would help more than their identity."* (F2)
+**Supports ER5.**
+
+### What we are changing
+
+| Priority | Change | From |
+|---|---|---|
+| 1 | Playback unlocks on arrival; default radius in tens of metres; remove the kilometre slider | Finding 1 |
+| 2 | An echo references a track instead of hosting an audio file | Finding 3 |
+| 3 | Audio-type label, the real track name, and a required "why I left this here" note | Findings 2, 5 |
+| 4 | One-tap reply with a track; play count visible to the sharer | Finding 4 |
+| 5 | Place name instead of latitude and longitude at the drop screen | All three sharers |
+
+### Limitations and next round
+
+Six participants, one session each, recorded from field notes rather than verbatim. Sharers and
+finders were tested separately, so no single echo was followed from the person who left it to the
+person who answered it, and one device was used throughout. The next round
+([`evaluation/test-plan.md`](../blob/main/evaluation/test-plan.md)) runs in pairs on two devices
+once the arrival gate exists, and closes the loop by returning to the sharer with whatever the
+finder did.
 
 ## Functional prototype (Lingjie Ruan)
 
