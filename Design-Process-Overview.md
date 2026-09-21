@@ -14,7 +14,7 @@ supplementary documentation/appendices as needed)
 ## User research findings (Xiru Wen)
 ## Interview Keywords
 
-| Theme | Keyword | Meaning / evidence | Design guidance |
+| Theme | Keyword | Meaning / evidence | Design implication|
 |---|---|---|---|
 | Contextual computing | Moment-driven | People pick by mood, weather, what they're doing, not a fixed taste | Each echo carries a mood and scene tag |
 | Contextual computing | Ambient sound memory | Grinder, lift, mahjong sounds are the strongest place anchors | Let users record their own ambient sound, keep traces |
