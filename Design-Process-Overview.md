@@ -20,18 +20,18 @@ One, people choose music by the moment, by their mood, the weather, what they're
 <table>
 <thead><tr><th>Theme</th><th>Keyword</th><th>Meaning / evidence</th><th>Design guidance</th></tr></thead>
 <tbody>
-<tr><td rowspan="2">Contextual computing</td><td>Moment-driven</td><td>People pick by mood, weather, what they're doing, not a fixed taste</td><td>Each echo carries a mood and scene tag</td></tr>
-<tr><td>Ambient sound memory</td><td>Grinder, lift, mahjong sounds are the strongest place anchors</td><td>Let users record their own ambient sound, keep traces</td></tr>
-<tr><td>Time-space matrix</td><td>Place-binding</td><td>A song sticks to a place once something happens there (lift, bus 66, park, lake)</td><td>Song pinned to a real spot on the map</td></tr>
-<tr><td rowspan="3">Curation over algorithm</td><td>Human curation</td><td>A messy playlist proves a human chose it, and people love that</td><td>EchoVibe shared queue that shows who picked it</td></tr>
-<tr><td>Discovery through people</td><td>Friends, communities, small venues; info is scattered</td><td>Place based distribution instead of algorithm feed</td></tr>
-<tr><td>Creator discovery gap</td><td>Indie makers most worry about being found by the right people</td><td>Let creators drop tracks at meaningful places</td></tr>
-<tr><td rowspan="2">Social, not social media</td><td>Person plus reason</td><td>A song with no name and no why is just an algorithm</td><td>Add a why line, anonymous but with context</td></tr>
-<tr><td>Anonymous curiosity</td><td>A stranger's trace has zero social pressure, so people listen harder</td><td>Nickname and avatar only, no live location</td></tr>
-<tr><td>Awareness to conversation</td><td>Want to reply but don't</td><td>They hold back because it's effort or awkward</td><td>One-step reply, like as icebreaker</td></tr>
-<tr><td rowspan="2">Privacy and self-presentation</td><td>Leaving is performing taste</td><td>Dropping a song shows your taste and risks privacy (anyone can guess where I am)</td><td>Leaving stays deliberate, allow edit and remove</td></tr>
-<tr><td>Asymmetric use</td><td>Everyone takes more than they give, and picks anonymous spots</td><td>Accept the imbalance, let people pick by anonymity</td></tr>
-<tr><td>Cold start</td><td>Persistence is trust</td><td>If a trace vanishes, the app feels dead</td><td>Seed local echoes, keep density within campus</td></tr>
+<tr><td rowspan="2">Contextual computing</td><td>Moment-driven</td><td>People pick by mood, weather, what they're doing, not a fixed taste<br><em>"Sunny weather makes me want happier music, while rainy weather makes me more likely to choose something calm." (T1_XiruWen)</em></td><td>Each echo carries a mood and scene tag</td></tr>
+<tr><td>Ambient sound memory</td><td>Grinder, lift, mahjong sounds are the strongest place anchors<br><em>"I don't have a song for that. It's the sound itself." (T1_Yiqin_Cai)</em></td><td>Let users record their own ambient sound, keep traces</td></tr>
+<tr><td>Time-space matrix</td><td>Place-binding</td><td>A song sticks to a place once something happens there (lift, bus 66, park, lake)<br><em>"The place. Definitely the place. My mood changes every day but that bus stop doesn't." (T1_Yiqin_Cai)</em></td><td>Song pinned to a real spot on the map</td></tr>
+<tr><td rowspan="3">Curation over algorithm</td><td>Human curation</td><td>A messy playlist proves a human chose it, and people love that<br><em>"That had to be a person. No normal algorithm would do that." (T4_CristinaZhang)</em></td><td>EchoVibe shared queue that shows who picked it</td></tr>
+<tr><td>Discovery through people</td><td>Friends, communities, small venues; info is scattered<br><em>"Mostly through friends, small online communities, or sometimes when I hear something playing in a café or a small venue." (T2_LingjieRuan)</em></td><td>Place based distribution instead of algorithm feed</td></tr>
+<tr><td>Creator discovery gap</td><td>Indie makers most worry about being found by the right people<br><em>"My biggest difficulty truly is how to let people who genuinely love this niche indie music discover me." (T3_JieWen)</em></td><td>Let creators drop tracks at meaningful places</td></tr>
+<tr><td rowspan="2">Social, not social media</td><td>Person plus reason</td><td>A song with no name and no why is just an algorithm<br><em>"A song with nobody behind it... Otherwise it's the same as an algorithm to me." (T1_Yiqin_Cai)</em></td><td>Add a why line, anonymous but with context</td></tr>
+<tr><td>Anonymous curiosity</td><td>A stranger's trace has zero social pressure, so people listen harder<br><em>"With a stranger I'd have no idea, so I'd actually listen properly to try and work it out." (T1_Yiqin_Cai)</em></td><td>Nickname and avatar only, no live location</td></tr>
+<tr><td>Awareness to conversation</td><td>Want to reply but don't</td><td>They hold back because it's effort or awkward<br><em>"I thought about writing, 'No, it doesn't,' underneath it, but that seemed a bit rude, so I didn't." (T3_CristinaZhang)</em></td><td>One-step reply, like as icebreaker</td></tr>
+<tr><td rowspan="2">Privacy and self-presentation</td><td>Leaving is performing taste</td><td>Dropping a song shows your taste and risks privacy (anyone can guess where I am)<br><em>"if I leave a song at my bus stop, and I'm there four times a week... anyone who wants to work out where I am can do it." (T1_Yiqin_Cai)</em></td><td>Leaving stays deliberate, allow edit and remove</td></tr>
+<tr><td>Asymmetric use</td><td>Everyone takes more than they give, and picks anonymous spots<br><em>"I'd take from everywhere and leave things only in places that aren't mine." (T1_Yiqin_Cai)</em></td><td>Accept the imbalance, let people pick by anonymity</td></tr>
+<tr><td>Cold start</td><td>Persistence is trust</td><td>If a trace vanishes, the app feels dead<br><em>"If there was nothing there, I'd assume it was empty everywhere." (T1_Yiqin_Cai)</em></td><td>Seed local echoes, keep density within campus</td></tr>
 </tbody>
 </table>
 
