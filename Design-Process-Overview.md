@@ -17,6 +17,8 @@ We ran 15 interviews with students, a music club member, three creators, and one
 One, people choose music by the moment, by their mood, the weather, what they're doing, not by a fixed taste. Two, a song sticks to a place once something happens there, a bus stop, a park, even a lift. Three, a trace is only trusted if there's a person and a reason behind it. Without that it's just an algorithm, and anonymity actually makes people more curious. Four, people want to reply to a trace but often don't, because replying is effort or awkward, and that reply is the moment that matters.
 ### Interview Keywords + key findings
 
+## Keywords
+
 <table>
 <thead><tr><th>Theme</th><th>Keyword</th><th>Meaning / evidence</th><th>Design guidance</th></tr></thead>
 <tbody>
@@ -30,10 +32,11 @@ One, people choose music by the moment, by their mood, the weather, what they're
 <tr><td>Anonymous curiosity</td><td>A stranger's trace has zero social pressure, so people listen harder<br><em>"With a stranger I'd have no idea, so I'd actually listen properly to try and work it out." (T1_Yiqin_Cai)</em></td><td>Nickname and avatar only, no live location</td></tr>
 <tr><td>Awareness to conversation</td><td>Want to reply but don't</td><td>They hold back because it's effort or awkward<br><em>"I thought about writing, 'No, it doesn't,' underneath it, but that seemed a bit rude, so I didn't." (T3_CristinaZhang)</em></td><td>One-step reply, like as icebreaker</td></tr>
 <tr><td rowspan="2">Privacy and self-presentation</td><td>Leaving is performing taste</td><td>Dropping a song shows your taste and risks privacy (anyone can guess where I am)<br><em>"if I leave a song at my bus stop, and I'm there four times a week... anyone who wants to work out where I am can do it." (T1_Yiqin_Cai)</em></td><td>Leaving stays deliberate, allow edit and remove</td></tr>
-<tr><td>Asymmetric use</td><td>Everyone takes more than they give, and picks anonymous spots<br><em>"I'd take from everywhere and leave things only in places that aren't mine." (T1_Yiqin_Cai)</em></td><td>Accept the imbalance, let people pick by anonymity</td></tr>
+<tr><td>Asymmetric use</td><td>People mostly lurk — taking more than they leave — and only drop traces in anonymous spots that aren't theirs<br><em>"I'd take from everywhere and leave things only in places that aren't mine." (T1_Yiqin_Cai)</em></td><td>Accept the imbalance, let people pick by anonymity</td></tr>
 <tr><td>Cold start</td><td>Persistence is trust</td><td>If a trace vanishes, the app feels dead<br><em>"If there was nothing there, I'd assume it was empty everywhere." (T1_Yiqin_Cai)</em></td><td>Seed local echoes, keep density within campus</td></tr>
 </tbody>
 </table>
+
 
 ### Social & Mobile Computing mapping
 
