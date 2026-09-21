@@ -40,8 +40,6 @@ supplementary documentation/appendices as needed)
 | F5 | Leaving is performing taste, with privacy risk, and use is naturally asymmetric | Leaving stays deliberate, allow edit and remove, accept the imbalance |
 | F6 | Creators' biggest pain is being found by the right people; everyone wants discovery with a story | Place based distribution, with context, with own recording |
 
-**Planner side note:** User made content is the only kind that lasts; pure virality does not. When a licence expires the song link dies, so we store a reference, never the audio. Contextual reach like the morning commute works.
-
 ## Social & Mobile Computing mapping
 
 | Course concept | What the research shows | How EchoSpot answers |
