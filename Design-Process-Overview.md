@@ -12,22 +12,22 @@ supplementary documentation/appendices as needed)
 </p>
 
 ## User research findings (Xiru Wen)
-## Keywords
+## Interview Keywords
 
-| Keyword | Meaning / evidence |
-|---|---|
-| Moment-driven | People pick by mood, weather, what they're doing, not a fixed taste |
-| Place-binding | A song sticks to a place once something happens there (lift, bus 66, park, lake) |
-| Human curation | A messy playlist proves a human chose it, and people love that |
-| Person plus reason | A song with no name and no why is just an algorithm |
-| Want to reply but don't | They hold back because it's effort or awkward |
-| Anonymous curiosity | A stranger's trace has zero social pressure, so people listen harder |
-| Leaving is performing taste | Dropping a song shows your taste and risks privacy (anyone can guess where I am) |
-| Ambient sound memory | Grinder, lift, mahjong sounds are the strongest place anchors |
-| Persistence is trust | If a trace vanishes, the app feels dead |
-| Discovery through people | Friends, communities, small venues; info is scattered |
-| Creator discovery gap | Indie makers most worry about being found by the right people |
-| Asymmetric use | Everyone takes more than they give, and picks anonymous spots |
+| Keyword | Meaning / evidence | Theme | Design guidance |
+|---|---|---|---|
+| Moment-driven | People pick by mood, weather, what they're doing, not a fixed taste | Contextual computing | Each echo carries a mood and scene tag |
+| Place-binding | A song sticks to a place once something happens there (lift, bus 66, park, lake) | Time-space matrix (different time, same place) | Song pinned to a real spot on the map |
+| Human curation | A messy playlist proves a human chose it, and people love that | Curation over algorithm | EchoVibe shared queue that shows who picked it |
+| Person plus reason | A song with no name and no why is just an algorithm | Social, not social media | Add a why line, anonymous but with context |
+| Want to reply but don't | They hold back because it's effort or awkward | Awareness to conversation | One-step reply, like as icebreaker |
+| Anonymous curiosity | A stranger's trace has zero social pressure, so people listen harder | Social, not social media | Nickname and avatar only, no live location |
+| Leaving is performing taste | Dropping a song shows your taste and risks privacy (anyone can guess where I am) | Privacy and self-presentation | Leaving stays deliberate, allow edit and remove |
+| Ambient sound memory | Grinder, lift, mahjong sounds are the strongest place anchors | Contextual computing and persistence | Let users record their own ambient sound, keep traces |
+| Persistence is trust | If a trace vanishes, the app feels dead | Cold start | Seed local echoes, keep density within campus |
+| Discovery through people | Friends, communities, small venues; info is scattered | Curation over algorithm | Place based distribution instead of algorithm feed |
+| Creator discovery gap | Indie makers most worry about being found by the right people | Curation over algorithm | Let creators drop tracks at meaningful places |
+| Asymmetric use | Everyone takes more than they give, and picks anonymous spots | Privacy and self-presentation | Accept the imbalance, let people pick by anonymity |
 
 ## Key findings
 
