@@ -18,7 +18,7 @@ One, people choose music by the moment, by their mood, the weather, what they're
 ### Interview Keywords + key findings
 
 <table>
-<thead><tr><th>Theme</th><th>Keyword</th><th>Meaning / evidence</th><th>Design guidance</th></tr></thead>
+<thead><tr><th>Theme</th><th>Keyword</th><th>Evidence</th><th>Design guidance</th></tr></thead>
 <tbody>
 <tr><td rowspan="2">Contextual computing</td><td>Moment-driven</td><td>People pick by mood, weather, what they're doing, not a fixed taste<br><em>"Sunny weather makes me want happier music, while rainy weather makes me more likely to choose something calm." (T1_XiruWen)</em></td><td>Each echo carries a mood and scene tag</td></tr>
 <tr><td>Ambient sound memory</td><td>Grinder, lift, mahjong sounds are the strongest place anchors<br><em>"I don't have a song for that. It's the sound itself." (T1_Yiqin_Cai)</em></td><td>Let users record their own ambient sound, keep traces</td></tr>
