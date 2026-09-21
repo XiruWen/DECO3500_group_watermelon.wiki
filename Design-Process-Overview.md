@@ -14,20 +14,20 @@ supplementary documentation/appendices as needed)
 ## User research findings (Xiru Wen)
 ## Interview Keywords
 
-| Keyword | Meaning / evidence | Theme | Design guidance |
+| Theme | Keyword | Meaning / evidence | Design guidance |
 |---|---|---|---|
-| Moment-driven | People pick by mood, weather, what they're doing, not a fixed taste | Contextual computing | Each echo carries a mood and scene tag |
-| Place-binding | A song sticks to a place once something happens there (lift, bus 66, park, lake) | Time-space matrix (different time, same place) | Song pinned to a real spot on the map |
-| Human curation | A messy playlist proves a human chose it, and people love that | Curation over algorithm | EchoVibe shared queue that shows who picked it |
-| Person plus reason | A song with no name and no why is just an algorithm | Social, not social media | Add a why line, anonymous but with context |
-| Want to reply but don't | They hold back because it's effort or awkward | Awareness to conversation | One-step reply, like as icebreaker |
-| Anonymous curiosity | A stranger's trace has zero social pressure, so people listen harder | Social, not social media | Nickname and avatar only, no live location |
-| Leaving is performing taste | Dropping a song shows your taste and risks privacy (anyone can guess where I am) | Privacy and self-presentation | Leaving stays deliberate, allow edit and remove |
-| Ambient sound memory | Grinder, lift, mahjong sounds are the strongest place anchors | Contextual computing and persistence | Let users record their own ambient sound, keep traces |
-| Persistence is trust | If a trace vanishes, the app feels dead | Cold start | Seed local echoes, keep density within campus |
-| Discovery through people | Friends, communities, small venues; info is scattered | Curation over algorithm | Place based distribution instead of algorithm feed |
-| Creator discovery gap | Indie makers most worry about being found by the right people | Curation over algorithm | Let creators drop tracks at meaningful places |
-| Asymmetric use | Everyone takes more than they give, and picks anonymous spots | Privacy and self-presentation | Accept the imbalance, let people pick by anonymity |
+| Contextual computing | Moment-driven | People pick by mood, weather, what they're doing, not a fixed taste | Each echo carries a mood and scene tag |
+| Contextual computing | Ambient sound memory | Grinder, lift, mahjong sounds are the strongest place anchors | Let users record their own ambient sound, keep traces |
+| Time-space matrix | Place-binding | A song sticks to a place once something happens there (lift, bus 66, park, lake) | Song pinned to a real spot on the map |
+| Curation over algorithm | Human curation | A messy playlist proves a human chose it, and people love that | EchoVibe shared queue that shows who picked it |
+| Curation over algorithm | Discovery through people | Friends, communities, small venues; info is scattered | Place based distribution instead of algorithm feed |
+| Curation over algorithm | Creator discovery gap | Indie makers most worry about being found by the right people | Let creators drop tracks at meaningful places |
+| Social, not social media | Person plus reason | A song with no name and no why is just an algorithm | Add a why line, anonymous but with context |
+| Social, not social media | Anonymous curiosity | A stranger's trace has zero social pressure, so people listen harder | Nickname and avatar only, no live location |
+| Awareness to conversation | Want to reply but don't | They hold back because it's effort or awkward | One-step reply, like as icebreaker |
+| Privacy and self-presentation | Leaving is performing taste | Dropping a song shows your taste and risks privacy (anyone can guess where I am) | Leaving stays deliberate, allow edit and remove |
+| Privacy and self-presentation | Asymmetric use | Everyone takes more than they give, and picks anonymous spots | Accept the imbalance, let people pick by anonymity |
+| Cold start | Persistence is trust | If a trace vanishes, the app feels dead | Seed local echoes, keep density within campus |
 
 ## Key findings
 
@@ -50,7 +50,6 @@ supplementary documentation/appendices as needed)
 | Awareness to conversation to mutual learning | Many traces get seen but not answered | We add the answer step |
 | Contextual computing | Mood, weather, activity, night safety are all context | Context is atmosphere and moment, not coordinates |
 | Social, not social media | People want anonymity, they don't want to meet the barista | No profiles, no follows; the social unit is a place, not a person |
-
 
 ## Clear experience requirements (Jie Wen)
 
