@@ -13,6 +13,26 @@ supplementary documentation/appendices as needed)
 
 ## User research findings (Xiru Wen)
 ## Interview Keywords
+## Keywords
+
+<table>
+<thead><tr><th>Theme</th><th>Keyword</th><th>Meaning / evidence</th><th>Design guidance</th></tr></thead>
+<tbody>
+<tr><td rowspan="2">Contextual computing</td><td>Moment-driven</td><td>People pick by mood, weather, what they're doing, not a fixed taste</td><td>Each echo carries a mood and scene tag</td></tr>
+<tr><td>Ambient sound memory</td><td>Grinder, lift, mahjong sounds are the strongest place anchors</td><td>Let users record their own ambient sound, keep traces</td></tr>
+<tr><td>Time-space matrix</td><td>Place-binding</td><td>A song sticks to a place once something happens there (lift, bus 66, park, lake)</td><td>Song pinned to a real spot on the map</td></tr>
+<tr><td rowspan="3">Curation over algorithm</td><td>Human curation</td><td>A messy playlist proves a human chose it, and people love that</td><td>EchoVibe shared queue that shows who picked it</td></tr>
+<tr><td>Discovery through people</td><td>Friends, communities, small venues; info is scattered</td><td>Place based distribution instead of algorithm feed</td></tr>
+<tr><td>Creator discovery gap</td><td>Indie makers most worry about being found by the right people</td><td>Let creators drop tracks at meaningful places</td></tr>
+<tr><td rowspan="2">Social, not social media</td><td>Person plus reason</td><td>A song with no name and no why is just an algorithm</td><td>Add a why line, anonymous but with context</td></tr>
+<tr><td>Anonymous curiosity</td><td>A stranger's trace has zero social pressure, so people listen harder</td><td>Nickname and avatar only, no live location</td></tr>
+<tr><td>Awareness to conversation</td><td>Want to reply but don't</td><td>They hold back because it's effort or awkward</td><td>One-step reply, like as icebreaker</td></tr>
+<tr><td rowspan="2">Privacy and self-presentation</td><td>Leaving is performing taste</td><td>Dropping a song shows your taste and risks privacy (anyone can guess where I am)</td><td>Leaving stays deliberate, allow edit and remove</td></tr>
+<tr><td>Asymmetric use</td><td>Everyone takes more than they give, and picks anonymous spots</td><td>Accept the imbalance, let people pick by anonymity</td></tr>
+<tr><td>Cold start</td><td>Persistence is trust</td><td>If a trace vanishes, the app feels dead</td><td>Seed local echoes, keep density within campus</td></tr>
+</tbody>
+</table>
+
 
 | Theme | Keyword | Meaning / evidence | Design guidance |
 |---|---|---|---|
