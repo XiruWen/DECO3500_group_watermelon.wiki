@@ -12,6 +12,9 @@ supplementary documentation/appendices as needed)
 </p>
 
 ## User research findings (Xiru Wen)
+We ran 15 interviews with students, a music club member, three creators, and one music app planner. Four things came up every single time.
+
+One, people choose music by the moment, by their mood, the weather, what they're doing, not by a fixed taste. Two, a song sticks to a place once something happens there, a bus stop, a park, even a lift. Three, a trace is only trusted if there's a person and a reason behind it. Without that it's just an algorithm, and anonymity actually makes people more curious. Four, people want to reply to a trace but often don't, because replying is effort or awkward, and that reply is the moment that matters.
 ## Interview Keywords
 
 | Theme | Keyword | Meaning / evidence | Design implication|
