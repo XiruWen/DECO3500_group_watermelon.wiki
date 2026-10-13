@@ -1,83 +1,72 @@
 # Prototype changelog
 
-What changed between versions of the EchoSpot prototype, and the evidence behind each change.
-Every entry answers the same question: *what did we learn that made this necessary?*
+How the prototype changed, and what we learned that made each change necessary.
 
 Live prototype: <https://xiruwen.github.io/DECO3500_group_watermelon/EchoSpot/>
 Source: [`EchoSpot/`](https://github.com/XiruWen/DECO3500_group_watermelon/tree/main/EchoSpot)
 
 ---
 
-## v1 — 14 September 2026 · Yiqin Cai
+## Iteration 1 — a prototype we could put in front of people
 
-The first working prototype: a map of nearby echoes, recording or uploading audio to leave one,
-mood and genre tags, a nickname and avatar, likes, and locally generated demo content so a new
-user never sees an empty map.
+A map of nearby echoes, recording or uploading audio to leave one, mood and genre tags, a
+nickname and avatar, likes, and locally generated demo content so the map is never empty.
 
-**What it let us learn.** It was enough to put in front of people, which is the only thing a
-first prototype has to be. It also exposed a gap between the concept and the build: an echo
-could be played from anywhere inside a 5 km radius, so "you have to be there" — the idea the
-whole project rests on — was not actually in the software.
+It was enough to test with, which is all a first prototype has to be. It also exposed a gap
+between the concept and the build: an echo could be played from anywhere inside a 5 km radius,
+so "you have to be there" — the idea the whole project rests on — was not actually in the
+software.
 
 ---
 
-## v2 — 13 October 2026 · Xiru Wen
+## Iteration 2 — built from the round 1 evaluation
 
-Built directly from the round 1 evaluation ([`evaluation/findings.md`](https://github.com/XiruWen/DECO3500_group_watermelon/blob/main/evaluation/findings.md)).
+Six in-situ sessions produced seven findings ([`evaluation/findings.md`](https://github.com/XiruWen/DECO3500_group_watermelon/blob/main/evaluation/findings.md)).
+Five of them became changes.
 
 | Change | The finding behind it |
 |---|---|
-| **Playback gated by distance**, with a short preview from further away | All three finders refused to widen the search radius. *"If I drag the range farther out, then I'm just browsing songs from random parts of Brisbane. I could do that in any music app."* (F3) |
-| **Streaming links** as an alternative to audio files | A sharer set out to leave a Prince track and could not: *"The song is in Spotify, not in my Files app... I haven't had MP3s on my phone for years."* (S3) |
-| **Audio type** label and a **"why I left this here"** line | One finder expected a song, found nine seconds of humming, and stopped exploring altogether. *"Tell me what kind of audio it is before I open it."* (F2) |
-| **Reactions and one-tap replies**, no direct messaging | Both sides wanted to answer in one gesture and refused private contact. *"I don't need to contact them properly. That would be too much for a stranger."* (F1) |
-| **Play counts** shown on an echo | *"If I left two or three and there was never any reaction at all — not even a play count or a like — I would probably stop."* (S1) |
-| Responsive layout | The prototype had only been used on a laptop. |
+| **Playback gated by distance**, with a short preview from further away | All three finders refused to widen the search radius. *"If I drag the range farther out, then I'm just browsing songs from random parts of Brisbane. I could do that in any music app."* |
+| **Streaming links** as an alternative to audio files | A sharer set out to leave a Prince track and could not: *"The song is in Spotify, not in my Files app... I haven't had MP3s on my phone for years."* |
+| **Audio type** label and a **"why I left this here"** line | One finder expected a song, found nine seconds of humming, and stopped exploring altogether. *"Tell me what kind of audio it is before I open it."* |
+| **Reactions and one-tap replies**, no direct messaging | Both sides wanted to answer in one gesture and refused private contact. *"I don't need to contact them properly. That would be too much for a stranger."* |
+| **Play counts** on an echo | *"If I left two or three and there was never any reaction at all — not even a play count or a like — I would probably stop."* |
 
 ---
 
-## v3 — 13–14 October 2026 · Chuxin Zhang
+## Iteration 3 — making the concept legible on a phone
 
-v2 had the right rules but they were hard to find on a phone, and the map was empty wherever
-you actually stood. v3 is about making the concept legible on the device it is meant for.
+The rules were right but hard to find on the device the concept depends on, and the map was
+empty wherever a person actually stood.
 
-### The lock state now arrives before the tap
+**The lock state arrives before the tap.** A locked echo looked identical to an unlocked one
+until you opened it and pressed play. Each row now carries its own state — *you are here ·
+full echo*, *9 s preview · walk 57 m to unlock*, or *opens in Spotify* — and the echo card
+leads with the distance, plus a **Take me there** button that opens directions. A locked echo
+offers a walk rather than a dead end, and the card keeps updating as you move.
 
-A locked echo looked identical to an unlocked one until you opened it and pressed play. Each
-row now carries its own state — *you are here · full echo*, *9 s preview · walk 57 m to
-unlock*, or *opens in Spotify* — and the echo card leads with the distance banner and a
-**Take me there** button that opens directions. A locked echo offers a walk, not a dead end.
-The card keeps updating as you move, so the moment you cross 50 m the player opens up.
+**Demo echoes cluster around wherever you are.** Opening the app on campus showed nothing at
+all: demo content had been scattered up to 2.8 km from wherever the app first ran. Echoes are
+now placed around the person, a few within arm's reach, and topped up if you open the app
+somewhere empty.
 
-### Demo echoes cluster around wherever you are
+**The map opens on the block you are standing on.** It used to open at city scale. It now
+opens at street level with a 300 m default radius, zooming out stops at roughly 800 m across,
+and a ◎ button returns you to your position.
 
-Opening the app at UQ showed nothing at all: demo content had been scattered 60–2800 m from
-wherever the app first ran. Echoes are now placed around the person — three within arm's
-reach, the rest within a short walk — and more are added if you open the app somewhere with
-nothing within 400 m. A visitor standing at our tradeshow stall gets content either way.
+**A tab bar instead of one crowded screen.** The map, the list and your own echoes were
+competing for a single screen through a drawer that always took up space. Each is now a page:
+**Map · Nearby · ＋ · You · More**, with the drop button centred. Nearby's badge counts what
+is playable from where you stand.
 
-### The map opens on the block you are standing on
+**You — the other half of the loop.** A sharer could never see what happened to what they
+left. The You page shows the echoes you left, how many times each was played, and what came
+back. This is the signal one participant said they needed in order to keep leaving echoes.
 
-It used to open at city scale. It now opens at street level with a 300 m default radius, and
-zooming out stops at roughly 800 m across. A ◎ button returns you to your position.
-
-### A tab bar instead of one crowded screen
-
-The map, the list and your own echoes were competing for a single screen through a drawer
-that always took up space. Each is now a page: **Map · Nearby · ＋ · You · More**, with the
-drop button centred. Nearby's badge counts what is playable from where you stand.
-
-### You: the other half of the loop
-
-A sharer could never see what happened to what they left. The **You** page shows the echoes
-you left, how many times each was played, and what came back. This is the signal S1 said they
-needed in order to keep leaving echoes at all.
-
-### Echoes that share a spot
-
-Every echo card now lists other echoes left within 60 m of it. A place accumulates a thread —
-which is the social unit this project argues for — **without anyone getting a profile or a
-visible location history**, a line the [Ethical Considerations](https://github.com/XiruWen/DECO3500_group_watermelon/wiki/Ethical-Considerations)
+**Echoes that share a spot.** Every echo card lists other echoes left within 60 m of it, so a
+place accumulates a thread. The social unit stays the place: nobody gets a profile or a
+visible location history, which is the line the
+[Ethical Considerations](https://github.com/XiruWen/DECO3500_group_watermelon/wiki/Ethical-Considerations)
 page commits us to.
 
 ---
@@ -86,6 +75,6 @@ page commits us to.
 
 | Gap | Why it matters |
 |---|---|
-| Echoes are stored in the browser only (IndexedDB) | Two devices cannot see each other's echoes. Multi-user interaction is currently demonstrated by handing one device over. Shared storage is the next piece of work, and the teaching team asked about it three times at the Week 9 stand-up. |
+| Echoes are stored in the browser only (IndexedDB) | Two devices cannot see each other's echoes, so multi-user interaction is currently demonstrated by handing one device over. Shared storage is the next piece of work. |
 | Round 2 evaluation not yet run | [`evaluation/test-plan.md`](https://github.com/XiruWen/DECO3500_group_watermelon/blob/main/evaluation/test-plan.md): paired sessions on two devices, closing the loop by returning to the sharer with whatever the finder did. |
-| Audio files can still be uploaded | The content-rights position is that released music travels as a link. Uploading is still possible, with a consent checkbox. |
+| Audio files can still be uploaded | Our content-rights position is that released music travels as a link. Uploading is still possible, behind a consent checkbox. |
