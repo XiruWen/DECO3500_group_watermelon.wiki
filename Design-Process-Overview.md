@@ -1,11 +1,3 @@
-• Link to your poster & promotional material up front
-• Link to the prototype + deploy/login instructions
-• Summary — the problem/opportunity and how you addressed it
-• Process — how you tackled it, with images/captions, evolution of ideas, limitations, relevant theory
-• Who did what
-• ~1,000 words plus images (references excluded, any consistent style, can link to additional
-supplementary documentation/appendices as needed)
-
 ## Poster and promotional material
 <p align="center">
   <img src="https://github.com/user-attachments/assets/92e57f1e-f486-4565-b19c-f4bb846262db" width="500">
