@@ -8,17 +8,6 @@
 **Live prototype:** https://xiruwen.github.io/DECO3500_group_watermelon/EchoSpot/
 **Source:** [`EchoSpot/`](https://github.com/XiruWen/DECO3500_group_watermelon/tree/main/EchoSpot)
 
-**How to use it**
-
-1. Open the link on a phone. It must be the HTTPS version, because browsers only allow location access over HTTPS.
-2. There is no login. Pick a nickname and an avatar.
-3. Allow location access, and microphone access if you want to record.
-4. Echoes are visible from anywhere, but only play within **50 m** of where they were left.
-5. To try it without walking, go to **More → Simulate location** and tap the map.
-
-Demo echoes are placed at real UQ St Lucia spots. Echoes are stored in each browser only, so two phones do not see each other's echoes.
-
-**Run locally:** `cd EchoSpot` then `python3 -m http.server 8765`, and open `localhost:8765`.
 
 ## Summary
 
