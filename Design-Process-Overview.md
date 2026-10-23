@@ -144,20 +144,15 @@ Early prototype
 
 <img src="https://github.com/user-attachments/assets/e27636f6-5723-4088-a2d8-f11c3d8a078b" width="800">
 
-**Early prototype (v1).** The first working version turned Concept C into a mobile web app, built with Leaflet and OpenStreetMap.
+**Early prototype (v1).** Our first working version turned Concept C into a mobile web app built on an interactive map of Brisbane.
 
-1. **The map.** It opens at city scale over Brisbane. Echoes appear as icon pins, and each icon reflects the echo's mood.
-2. **Nearby Echoes.** A side panel lists every echo inside an adjustable search radius (up to several kilometres). Each echo shows its title, the sharer's nickname, how long ago it was left, its distance and its likes, and can be played straight from the list.
-3. **Leaving an echo.** The **+** button drops a new echo at the user's position.
-4. **Testing aids.** A **Simulate location** toggle and a **Reset data** button make it possible to test without walking around. Demo echoes are generated so the map is never empty.
-5. **Identity.** There is no login. Every user starts as a nickname such as *Anonymous Traveler*.
+1. **Map.** Echoes appear as pins, each with an icon showing its mood.
+2. **Nearby Echoes.** A panel lists every echo inside an adjustable search radius. Each entry shows the title, the sharer's nickname, when it was left, its distance and its likes.
+3. **Listening and leaving.** Users can play an echo straight from the list, or tap **+** to leave their own at their current position.
+4. **Identity.** There is no login. Everyone starts with a nickname such as *Anonymous Traveler*.
+5. **Testing aids.** A **Simulate location** toggle lets us try the experience without walking around, and demo echoes keep the map from looking empty.
 
-This was enough to put in front of people, and round 1 evaluation exposed its gaps:
-
-1. **Location did not matter.** Anything within the radius could be played from anywhere, so the idea of having to be there was not in the software. The radius slider was replaced by distance-locked playback and a street-level map.
-2. **Titles were not enough.** A title alone did not tell a finder what they were about to hear. Echoes gained an audio-type label and a "why I left this here" note.
-3. **Likes were not enough.** A like was the only response possible. Replies and play counts were added.
-4. **The map was empty where people stood.** Demo echoes were scattered across the city, far from the user. They now cluster around the user's position.
+We built this version to check whether people would understand finding and leaving music by place. It became the prototype we used in round 1 evaluation.
 
 See the [Prototype changelog](https://github.com/XiruWen/DECO3500_group_watermelon/wiki/Prototype-changelog) for each change and the finding behind it.
 
