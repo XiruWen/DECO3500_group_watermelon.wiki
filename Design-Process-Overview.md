@@ -117,9 +117,6 @@ Four concepts and function diagram
 | <img src="https://github.com/user-attachments/assets/6e36b518-3004-4db0-97fa-52cb4032823f" width="400"> | <img src="https://github.com/user-attachments/assets/c2c7b44d-4962-4406-abab-85c133190df4" width="400"> |
 | <img src="https://github.com/user-attachments/assets/d02d2e10-c816-44b7-97a4-07c03bc50d24" width="400"> | <img src="https://github.com/user-attachments/assets/f10383fe-d3f7-4e23-bfdc-bbae1fc54a96" width="400"> |
 
-
-**From three ideas to four interaction concepts**
-
 Our proposal ended with three content ideas:
 
 - **Sound Trace**: leave a track at a spot.
@@ -149,18 +146,18 @@ Early prototype
 
 **Early prototype (v1).** The first working version turned Concept C into a mobile web app, built with Leaflet and OpenStreetMap.
 
-- **The map.** It opens at city scale over Brisbane. Echoes appear as icon pins, and each icon reflects the echo's mood.
-- **Nearby Echoes.** A side panel lists every echo inside an adjustable search radius (up to several kilometres). Each echo shows its title, the sharer's nickname, how long ago it was left, its distance and its likes, and can be played straight from the list.
-- **Leaving an echo.** The **+** button drops a new echo at the user's position.
-- **Testing aids.** A **Simulate location** toggle and a **Reset data** button make it possible to test without walking around. Demo echoes are generated so the map is never empty.
-- **Identity.** There is no login. Every user starts as a nickname such as *Anonymous Traveler*.
+1. **The map.** It opens at city scale over Brisbane. Echoes appear as icon pins, and each icon reflects the echo's mood.
+2. **Nearby Echoes.** A side panel lists every echo inside an adjustable search radius (up to several kilometres). Each echo shows its title, the sharer's nickname, how long ago it was left, its distance and its likes, and can be played straight from the list.
+3. **Leaving an echo.** The **+** button drops a new echo at the user's position.
+4. **Testing aids.** A **Simulate location** toggle and a **Reset data** button make it possible to test without walking around. Demo echoes are generated so the map is never empty.
+5. **Identity.** There is no login. Every user starts as a nickname such as *Anonymous Traveler*.
 
 This was enough to put in front of people, and round 1 evaluation exposed its gaps:
 
-- **Location did not matter.** Anything within the radius could be played from anywhere, so the idea of having to be there was not in the software. The radius slider was replaced by distance-locked playback and a street-level map.
-- **Titles were not enough.** A title alone did not tell a finder what they were about to hear. Echoes gained an audio-type label and a "why I left this here" note.
-- **Likes were not enough.** A like was the only response possible. Replies and play counts were added.
-- **The map was empty where people stood.** Demo echoes were scattered across the city, far from the user. They now cluster around the user's position.
+1. **Location did not matter.** Anything within the radius could be played from anywhere, so the idea of having to be there was not in the software. The radius slider was replaced by distance-locked playback and a street-level map.
+2. **Titles were not enough.** A title alone did not tell a finder what they were about to hear. Echoes gained an audio-type label and a "why I left this here" note.
+3. **Likes were not enough.** A like was the only response possible. Replies and play counts were added.
+4. **The map was empty where people stood.** Demo echoes were scattered across the city, far from the user. They now cluster around the user's position.
 
 See the [Prototype changelog](https://github.com/XiruWen/DECO3500_group_watermelon/wiki/Prototype-changelog) for each change and the finding behind it.
 
