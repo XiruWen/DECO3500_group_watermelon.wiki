@@ -75,7 +75,7 @@ Reason: makes location essential to the experience rather than an added feature.
 
 ---
 
-### 11/8/2026 (Saturday) · Online Meeting
+### 15/8/2026 (Saturday) · Online Meeting
 
 **Present:** Yiqin Cai, Lingjie Ruan, Xiru Wen, Jie Wen, Chuxin Zhang
 
