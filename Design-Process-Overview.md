@@ -293,7 +293,7 @@ Visitors opened EchoSpot on their own phones by scanning a QR code or tapping an
 
 | Member | Main contributions |
 |---|---|
-| Yiqin Cai (Rach) | Concept sketches A–D, early prototype, stand-up records |
+| Yiqin Cai (Rach) | Concept sketches A–D, early and functional prototype, stand-up records |
 | Lingjie Ruan (Jay) | Functional prototype (v1–v3), deployment |
 | Xiru Wen (Lily) | User research synthesis, social & mobile computing mapping, repository and README |
 | Jie Wen (Cho) | Experience requirements (ER1–ER9) |
