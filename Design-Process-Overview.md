@@ -130,6 +130,32 @@ Early prototype
 <img src="https://github.com/user-attachments/assets/e27636f6-5723-4088-a2d8-f11c3d8a078b" width="800">
 
 
+**From three ideas to four interaction concepts**
+
+Our proposal ended with three content ideas:
+
+- **Sound Trace**: leave a track at a spot.
+- **Mood Marks**: a track tagged with a mood.
+- **Place Mixtape**: one growing playlist per place.
+
+The interviews then showed that a song sticks to a place once something has happened there, and that a trace is only trusted when it stays and has a person behind it. That shifted our question from *what* is left to *how someone finds it while standing there*. These four sketches explore different answers.
+
+**Concept A: AR Camera.** The user points the phone camera at a place. Music left by others floats where it was dropped, and marker size shows distance. Aiming the reticle at a marker plays it, and tapping + drops a track where the user is standing. This is the most literal version of "music in a place." However, it asks people to hold a camera up in public, outdoor AR positioning is unreliable, and it is hard to prototype convincingly on the web.
+
+**Concept B: NFC Tag.** A physical tag is fixed at a location. Holding the phone close opens that spot's playlist, with no searching, and the user can add a track there. Presence is guaranteed: you have to be there to hear it. The limitation is that echoes can only exist where we have installed tags, with the venue's permission. People could not leave something at their own bus stop or lift.
+
+**Concept C: Live Map.** A map shows pins for tracks other people left nearby. A dashed ring marks how far the user can reach, and grey pins are too far away to open. Selecting a pin opens a preview card, and + drops a track at the user's position. This concept supports both awareness (what is around me) and the rule of being there (what I can actually play). It also uses a familiar map pattern that works on any phone.
+
+**Concept D: Zone Playlist.** There is no map. The app detects the zone the user is in and shows its place name instead of coordinates, along with one shared playlist, newest first. Anyone inside the zone can add a song, and older tracks fade or expire so the zone keeps changing. This is Place Mixtape in its purest form and gives the strongest sense of "we were all here." However, zones are coarse, and expiring tracks conflicts with what participants told us: *"If there was nothing there, I'd assume it was empty everywhere."*
+
+**What we took forward.** We built on **Concept C** and carried parts of the others into it:
+
+- **Grey "too far" pins** became distance-locked playback.
+- **From D**: the place name and the shared spot became a place name on the drop screen and a thread of echoes left close together.
+- **From B**: "you have to be there" became a core rule. NFC returned at the tradeshow as a way for visitors to open EchoSpot on their own phones.
+
+
+
 ## Evaluation findings (Chuxin Zhang)
 
 ### Method
