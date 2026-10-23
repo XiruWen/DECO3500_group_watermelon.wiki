@@ -125,10 +125,6 @@ Four concepts and function diagram
 | <img src="https://github.com/user-attachments/assets/6e36b518-3004-4db0-97fa-52cb4032823f" width="400"> | <img src="https://github.com/user-attachments/assets/c2c7b44d-4962-4406-abab-85c133190df4" width="400"> |
 | <img src="https://github.com/user-attachments/assets/d02d2e10-c816-44b7-97a4-07c03bc50d24" width="400"> | <img src="https://github.com/user-attachments/assets/f10383fe-d3f7-4e23-bfdc-bbae1fc54a96" width="400"> |
 
-Early prototype
-
-<img src="https://github.com/user-attachments/assets/e27636f6-5723-4088-a2d8-f11c3d8a078b" width="800">
-
 
 **From three ideas to four interaction concepts**
 
@@ -153,6 +149,12 @@ The interviews then showed that a song sticks to a place once something has happ
 - **Grey "too far" pins** became distance-locked playback.
 - **From D**: the place name and the shared spot became a place name on the drop screen and a thread of echoes left close together.
 - **From B**: "you have to be there" became a core rule. NFC returned at the tradeshow as a way for visitors to open EchoSpot on their own phones.
+
+
+Early prototype
+
+<img src="https://github.com/user-attachments/assets/e27636f6-5723-4088-a2d8-f11c3d8a078b" width="800">
+
 
 
 
