@@ -3,6 +3,30 @@
   <img src="https://github.com/user-attachments/assets/92e57f1e-f486-4565-b19c-f4bb846262db" width="500">
 </p>
 
+### Prototype
+
+**Live prototype:** https://xiruwen.github.io/DECO3500_group_watermelon/EchoSpot/
+**Source:** [`EchoSpot/`](https://github.com/XiruWen/DECO3500_group_watermelon/tree/main/EchoSpot)
+
+**How to use it**
+
+1. Open the link on a phone. It must be the HTTPS version, because browsers only allow location access over HTTPS.
+2. There is no login. Pick a nickname and an avatar.
+3. Allow location access, and microphone access if you want to record.
+4. Echoes are visible from anywhere, but only play within **50 m** of where they were left.
+5. To try it without walking, go to **More → Simulate location** and tap the map.
+
+Demo echoes are placed at real UQ St Lucia spots. Echoes are stored in each browser only, so two phones do not see each other's echoes.
+
+**Run locally:** `cd EchoSpot` then `python3 -m http.server 8765`, and open `localhost:8765`.
+
+## Summary
+
+People often connect a song with a place: a bus stop, a lift, a lake. Yet there is no way to leave music at that place for whoever comes next. EchoSpot lets a person leave a sound, an *echo*, at a physical spot. It can only be heard by someone who later stands within 50 m of it. Each echo carries a mood, an audio type and a short "why I left this here" note. Finders can answer with a like or a one-tap reply, without profiles or direct messages. The social unit is the place, not the person: EchoSpot supports "different time, same place" interaction between strangers who never meet.
+
+We got here through 15 interviews, four concept sketches, a v1 prototype tested in six in-situ sessions, and two further iterations built from those findings. The result was exhibited at the Week 12 tradeshow.
+
+
 ## User research findings (Xiru Wen)
 We ran 15 interviews, a music club member, three creators, and one music app planner. Four things came up every single time.
 
@@ -233,3 +257,65 @@ Users can also leave their own echo at their current location by uploading an au
 *Figure 2. Users can upload or record audio and leave an echo at their current location.*
 
 A simulated location mode is included for testing the location-based interaction without physically travelling to different locations. The current prototype stores data locally in the browser and is mainly used to demonstrate and test the core interaction.
+
+*This section describes v1, the version tested in round 1. The search-radius slider and remote playback were later replaced by a 50 m unlock; see [Iteration and final prototype](#iteration-and-final-prototype).*
+
+
+## Iteration and final prototype
+
+Round 1 produced five prioritised changes (see *What we are changing* above). Two further iterations followed; full detail is in the [Prototype changelog](https://github.com/XiruWen/DECO3500_group_watermelon/wiki/Prototype-changelog).
+
+**Iteration 2: built from the round 1 evaluation**
+
+- **Playback is gated by distance.** No finder in round 1 widened the search radius, which showed that being at the place is the value.
+- **Streaming links** are offered as an alternative to audio files. A sharer could not leave a Spotify track in v1.
+- **Each echo carries an audio-type label and a "why I left this here" note.** A finder who expected a song and found humming had stopped exploring.
+- **Likes and one-tap replies** were added, with no direct messaging.
+- **Play counts** are shown to the sharer, so leaving an echo never meets total silence.
+
+**Iteration 3: making the concept legible on a phone**
+
+- **Each echo shows its lock state before it is tapped.** A **Take me there** button opens directions.
+- **Demo echoes are placed around the user,** and the map opens at street level.
+- **A tab bar replaces the crowded single screen:** Map · Nearby · ＋ · You · More.
+- **The You page closes the sharer's loop:** it shows the echoes a person left and how many times each was played.
+- **Echoes left within 60 m of each other are listed together,** so a place builds a thread.
+
+**Final version**
+
+- **Audio is locked beyond 50 m.** From further away only the text description is shown, so arrival is the reward and a place cannot be browsed remotely.
+- **Released music is shared as a streaming link.** Recording and uploading are for a person's own sounds.
+
+**Tradeshow (Week 12)**
+
+Visitors opened EchoSpot on their own phones by scanning a QR code or tapping an NFC tag. The browser asked them for location and microphone access, and they explored demo echoes seeded around the room. To show the sharer-to-finder loop, a phone was passed between two visitors: one left an echo, and the other found it. What we observed:
+
+- **The core flow worked without help.** Following the stall guidance, visitors were able to both find and listen to an echo and leave one of their own, on their own phones.
+- **The most common question was about content safety.** Many visitors asked what would stop someone from uploading offensive or harmful audio, and whether echoes are checked before others can hear them.
+- **This confirmed moderation as a priority for deployment.** We explained that the prototype keeps echoes on each phone, so nothing reaches other people unchecked, and that a deployed version would review every echo before it is published (see [Ethical Considerations](https://github.com/XiruWen/DECO3500_group_watermelon/wiki/Ethical-Considerations)).
+
+**Limitations**
+
+- **Storage is local.** Echoes stay in the browser where they were made (IndexedDB), so multi-user interaction is demonstrated on a shared device.
+- **Planned for deployment:** cloud storage, and review of each echo before it is published (see [Ethical Considerations](https://github.com/XiruWen/DECO3500_group_watermelon/wiki/Ethical-Considerations)).
+- **Round 2 evaluation has not been run.** It is planned as paired sessions on two devices ([test plan](https://github.com/XiruWen/DECO3500_group_watermelon/blob/main/evaluation/test-plan.md)).
+
+## Who did what
+
+| Member | Main contributions |
+|---|---|
+| Yiqin Cai (Rach) | Concept sketches A–D, early prototype, stand-up records |
+| Lingjie Ruan (Jay) | Functional prototype (v1–v3), deployment |
+| Xiru Wen (Lily) | User research synthesis, social & mobile computing mapping, repository and README |
+| Jie Wen (Cho) | Experience requirements (ER1–ER9) |
+| Chuxin Zhang (Cristina) | Round 1 evaluation, Ethical Considerations, Prototype changelog |
+| All members | Interviews (15 in total), poster, pitch, tradeshow |
+
+## References
+
+Bassoli, A., Moore, J., & Agamanolis, S. (2006). tunA: Socialising music sharing on the move. In K. O'Hara & B. Brown (Eds.), *Consuming music together: Social and collaborative aspects of music consumption technologies* (pp. 151–172). Springer.
+
+Frith, J., & Saker, M. (2017). Understanding Yik Yak: Location-based sociability and the communication of place. *First Monday, 22*(10). https://doi.org/10.5210/fm.v22i10.7442
+
+Launay, J., & Dunbar, R. I. M. (2015). Playing with strangers: Which shared traits attract us most to new people? *PLOS ONE, 10*(6), e0129688. https://doi.org/10.1371/journal.pone.0129688
+
