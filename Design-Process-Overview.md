@@ -1,11 +1,11 @@
 ## Poster and promotional material
 <p align="center">
-  <img src="[EchoSpot_Poster_A2.pdf](https://github.com/user-attachments/assets/667c2f5c-809a-431b-aedd-55c353992cdd)" width="500">
+  <a href="https://github.com/XiruWen/DECO3500_group_watermelon/blob/main/promotional/EchoSpot_Poster_A2.pdf">
+    <img src="https://github.com/user-attachments/assets/e9a0c0c8-4c48-44f7-9e53-6944ceb80c66" width="500" alt="EchoSpot tradeshow poster">
+  </a>
 </p>
 
-
-<img width="7072" height="10000" alt="EchoSpot_Poster_A2_01(1)" src="https://github.com/user-attachments/assets/e9a0c0c8-4c48-44f7-9e53-6944ceb80c66" />
-
+<p align="center"><em>EchoSpot tradeshow poster (A2). Click the image to open the print PDF.</em></p>
 
 
 ### Prototype
