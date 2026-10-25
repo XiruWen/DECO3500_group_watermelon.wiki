@@ -4,6 +4,9 @@
 </p>
 
 
+<img width="7072" height="10000" alt="EchoSpot_Poster_A2_01(1)" src="https://github.com/user-attachments/assets/e9a0c0c8-4c48-44f7-9e53-6944ceb80c66" />
+
+
 
 ### Prototype
 
