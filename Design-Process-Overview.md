@@ -52,76 +52,34 @@ One, people choose music by the moment, by their mood, the weather, what they're
 
 ## Clear experience requirements (Jie Wen)
 
-### Design Goal
+# Clear Experience Requirements (Jie Wen)
 
-EchoSpot aims to turn individual music listening in everyday places into a **shared, low-pressure and context-aware social experience**.
+## Design Goal
 
-Instead of recommending music only based on fixed listening preferences, EchoSpot connects music with the user's **current place, mood and situation**, allowing people to discover traces left by others at meaningful physical locations.
+EchoSpot transforms individual music listening into a **shared, low-pressure, and location-based social experience**, connecting music discovery with users' current mood, activities, and physical surroundings.
 
----
+## Key Experience Requirements
 
-### From Research Findings to Experience Requirements
+Based on user interviews, eight requirements were identified:
 
-Our experience requirements were developed directly from the user research findings.
+- **ER1 – Context:** Music discovery should reflect users' current mood and situation.
+- **ER2 – Place:** Music traces should connect to meaningful physical locations.
+- **ER3 – Human Curation:** Discovery should feel personal rather than algorithm-driven.
+- **ER4 – Human Context:** Each Echo should include a nickname and short reason.
+- **ER5 – Anonymity:** Users should explore others' music without social pressure.
+- **ER6 – Lightweight Interaction:** Reactions and replies should be quick and effortless.
+- **ER7 – Privacy:** Users should control what they share or remove.
+- **ER8 – Persistence:** Echoes should remain visible to maintain location-based engagement.
 
-| Research Finding | Experience Requirement |
-|---|---|
-| **Moment-driven** — people choose music based on mood, weather and what they are doing at that moment. | **ER1:** Music discovery should reflect the user's current context rather than only their fixed music taste. |
-| **Place-binding** — songs become strongly connected to places where something happened. | **ER2:** Music traces should feel meaningfully connected to real physical locations. |
-| **Human curation** — people value music selected by real people rather than only algorithms. | **ER3:** Music discovery should feel human-curated rather than like another algorithmic recommendation feed. |
-| **Person plus reason** — a song without a person or reason can feel like an algorithm recommendation. | **ER4:** Each Echo should provide enough human context to show who left it and why. |
-| **Anonymous curiosity** — traces from strangers can create curiosity with less social pressure. | **ER5:** Users should be able to discover other people's traces without being forced into direct social relationships. |
-| **Want to reply but don't** — people often want to respond but stop because it feels awkward or requires effort. | **ER6:** Responding to an Echo should be quick, lightweight and low-pressure. |
-| **Leaving is performing taste** — leaving music can reveal personal taste and potentially location information. | **ER7:** Users should remain in control of what they share and should not expose unnecessary personal information. |
-| **Persistence is trust** — if traces disappear, the application can feel inactive or unreliable. | **ER9:** Echoes should remain persistent enough for locations to feel active and socially meaningful. |
+## Design Implications
 
----
+These requirements inform **mood tags, location-based Echoes, anonymous sharing, lightweight replies, privacy controls, and persistent music traces**.
 
-### Key Experience Qualities
+## Validation
 
-Based on these requirements, the EchoSpot experience should:
+Prototype testing will evaluate whether contextual discovery feels relevant, human-curated Echoes create emotional connections, and anonymous interactions remain comfortable and intuitive.
 
-- connect music discovery with the user's **current context and mood**;
-- make music feel connected to a **real physical place**;
-- support **human-curated discovery** rather than only algorithmic recommendation;
-- provide a **person and reason** behind each Echo;
-- maintain **anonymous and low-pressure social interaction**;
-- make reactions or replies **quick and lightweight**;
-- protect **privacy and user control**;
-- maintain persistent traces so locations feel **active and trustworthy**.
-
----
-
-### What Still Needs to Be Validated
-
-Although these requirements are grounded in our interviews, several experience qualities still need to be tested through the prototype:
-
-- whether mood and contextual information actually make music discovery feel more relevant;
-- whether attaching an Echo to a physical place adds meaningful value;
-- whether a nickname and a short reason are enough to make the Echo feel human;
-- whether anonymity creates curiosity without making users uncomfortable;
-- whether one-step reactions reduce the awkwardness of responding;
-- whether users feel comfortable leaving location-linked traces;
-- whether persistent Echoes make a location feel more active and trustworthy.
-
----
-
-### Design Implications
-
-These requirements currently guide several EchoSpot design decisions:
-
-- **Mood / scene tags** → support moment-driven discovery;
-- **Location-based Echoes** → support place-binding;
-- **Nickname + short reason** → provide human context;
-- **No detailed social profile or live location** → reduce social pressure and protect privacy;
-- **Like / lightweight reply** → reduce the effort of responding;
-- **Edit / remove controls** → support user control;
-- **Persistent Echoes** → help places feel socially active.
-
-The requirements will continue to be refined after prototype evaluation.
-
-**Full requirements document:**  
-[Experience Requirements](https://github.com/XiruWen/DECO3500_group_watermelon/blob/main/design/requirements.md)
+**Full document:** [Experience Requirements](https://github.com/XiruWen/DECO3500_group_watermelon/blob/main/design/requirements.md)
 
 ## Early prototype (Yiqin Cai)
 Four concepts and function diagram
