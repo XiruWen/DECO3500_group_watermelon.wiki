@@ -1,8 +1,8 @@
 ## Poster and promotional material
 <p align="center">
-  <img src="[EchoSpot_Poster_A2.pdf](https://github.com/user-attachments/files/33940248/EchoSpot_Poster_A2.pdf)" width="500">
+  <img src="[EchoSpot_Poster_A2.pdf](https://github.com/user-attachments/assets/667c2f5c-809a-431b-aedd-55c353992cdd)" width="500">
 </p>
-[EchoSpot_Poster_A2.pdf](https://github.com/user-attachments/files/33940268/EchoSpot_Poster_A2.pdf)
+
 
 
 ### Prototype
@@ -41,6 +41,18 @@ One, people choose music by the moment, by their mood, the weather, what they're
 <tr><td>Cold start</td><td>Persistence is trust</td><td>If a trace vanishes, the app feels dead<br><em>"If there was nothing there, I'd assume it was empty everywhere." (T1_Yiqin_Cai)</em></td><td>Seed local echoes, keep density within campus</td></tr>
 </tbody>
 </table>
+
+
+### Social & Mobile Computing mapping
+
+| Course concept | What the research shows | How EchoSpot answers |
+|---|---|---|
+| **Time-space**: same vs different time, same vs different place, makes four cases. A phone app is most useful for "different time, same place" (you see what someone left after they're gone) | Parties are same time same place; but lift songs and bus 66 songs are found "different time, same place" | EchoSpot's main mode sits in that "different time, same place" cell, where tech actually earns its keep |
+| **Awareness to conversation to mutual learning**: first you notice a trace, then you reply, then over time the trace builds into shared memory | Many traces get seen but not answered, the conversation step breaks | We add the reply step on purpose, so an echo can go from noticed to answered |
+| **Contextual computing**: the app should know the "here and now" background, not just a GPS pin | Mood, weather, what you're doing | We treat context as atmosphere plus the moment, not coordinates; so an echo carries a mood tag and a why line |
+| **Social, not social media**: real human interaction, not another platform to grow followers and a persona | People want anonymity, they don't want to be friends with the barista | No profile, no follows, no feed; the social unit is a place, not a person |
+
+## Clear experience requirements (Jie Wen)
 
 # Clear Experience Requirements (Jie Wen)
 
