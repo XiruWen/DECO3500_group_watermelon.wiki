@@ -1,6 +1,6 @@
 ## Poster and promotional material
 <p align="center">
-  <img src="https://github.com/user-attachments/files/33940190/EchoSpot_Poster_A2.pdf" width="500">
+  <img src="[EchoSpot_Poster_A2.pdf](https://github.com/user-attachments/files/33940248/EchoSpot_Poster_A2.pdf)" width="500">
 </p>
 
 
