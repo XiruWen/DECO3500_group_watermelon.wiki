@@ -2,6 +2,7 @@
 <p align="center">
   <img src="[EchoSpot_Poster_A2.pdf](https://github.com/user-attachments/files/33940248/EchoSpot_Poster_A2.pdf)" width="500">
 </p>
+[EchoSpot_Poster_A2.pdf](https://github.com/user-attachments/files/33940268/EchoSpot_Poster_A2.pdf)
 
 
 ### Prototype
