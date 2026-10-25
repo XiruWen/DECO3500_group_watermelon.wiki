@@ -147,7 +147,11 @@ See the [Prototype changelog](https://github.com/XiruWen/DECO3500_group_watermel
 
 We developed a functional prototype of **EchoSpot** to demonstrate the core location-based music sharing experience. Users can discover audio echoes around their current location through an interactive map and adjust the search radius to explore nearby content.
 
-<img width="1467" height="710" alt="截屏2026-09-21 下午7 31 58" src="https://github.com/user-attachments/assets/8e4abbe4-bdbb-4c52-af41-0aa530d6c7ae" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/187656f3-af07-4cef-9ade-eddc20ec5a58" width="700" alt="EchoSpot tradeshow stall">
+</p>
+
 
 *Figure 1. EchoSpot displays nearby audio echoes based on the user's location.*
 
