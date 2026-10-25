@@ -118,7 +118,11 @@ The interviews then showed that a song sticks to a place once something has happ
 
 Early prototype
 
-<img src="https://github.com/user-attachments/assets/e27636f6-5723-4088-a2d8-f11c3d8a078b" width="800">
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e27636f6-5723-4088-a2d8-f11c3d8a078b" width="700" alt="EchoSpot early prototype (v1)">
+</p>
+
+<p align="center"><em>Early prototype (v1): map of Brisbane with mood pins and the Nearby Echoes panel.</em></p>
 
 **Early prototype (v1).** Our first working version turned Concept C into a mobile web app built on an interactive map of Brisbane.
 
